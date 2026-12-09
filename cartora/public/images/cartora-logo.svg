@@ -1,0 +1,8 @@
+<svg width="156" height="40" viewBox="0 0 156 40" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Cartora">
+  <rect x="2" y="4" width="32" height="32" rx="10" fill="#173F35"/>
+  <path d="M13 15V13.5C13 10.7386 15.2386 8.5 18 8.5C20.7614 8.5 23 10.7386 23 13.5V15" stroke="#C49A52" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M10.5 15H25.5L24.4 27.2C24.28 28.5 23.19 29.5 21.88 29.5H14.12C12.81 29.5 11.72 28.5 11.6 27.2L10.5 15Z" stroke="#FAF9F5" stroke-width="2" stroke-linejoin="round"/>
+  <circle cx="18" cy="22" r="2" fill="#C49A52"/>
+  <text x="44" y="27" fill="#173F35" font-family="system-ui, -apple-system, sans-serif" font-size="24" font-weight="900" letter-spacing="-1">cartora</text>
+  <circle cx="137" cy="24.5" r="3" fill="#C49A52"/>
+</svg>
